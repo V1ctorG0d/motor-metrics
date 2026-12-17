@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "jiM8+txxElg=",
+  "success": true,
+  "projectFilePath": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\MotorMetrics.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mulle\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.1\\microsoft.aspnetcore.openapi.11.0.1.nupkg.sha512",
+    "C:\\Users\\mulle\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}
