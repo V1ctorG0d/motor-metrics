@@ -1,5 +1,6 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/MotorMetrics.Api/MotorMetrics.Api.csproj" />
+    <Project Path="src/MotorMetrics.Simulator/MotorMetrics.Simulator.csproj" />
   </Folder>
 </Solution>

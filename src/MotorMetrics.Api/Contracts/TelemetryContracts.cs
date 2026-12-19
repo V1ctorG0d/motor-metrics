@@ -4,7 +4,7 @@ public record RawSensorPacket(
     DateTime TimestampUtc,
     PowertrainData Powertrain,
     ChassisData Chassis,
-    ElectralData Electral
+    ElectricalData Electrical
 );
 
 public record PowertrainData(
@@ -29,7 +29,7 @@ public record ChassisData(
     double AirBrakePrimaryBar
 );
 
-public record ElectralData(
+public record ElectricalData(
     double BatteryVoltage,
     double BatteryStateOfChargePercent,
     double DpfSootLevelPercent

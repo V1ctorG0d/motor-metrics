@@ -1,0 +1,17 @@
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\bin\Debug\net11.0\MotorMetrics.Simulator.exe
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\bin\Debug\net11.0\MotorMetrics.Simulator.deps.json
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\bin\Debug\net11.0\MotorMetrics.Simulator.runtimeconfig.json
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\bin\Debug\net11.0\MotorMetrics.Simulator.runtimeconfig.dev.json
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\bin\Debug\net11.0\MotorMetrics.Simulator.dll
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\bin\Debug\net11.0\MotorMetrics.Simulator.pdb
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\obj\Debug\net11.0\MotorMetrics.Simulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\obj\Debug\net11.0\MotorMetrics.Simulator.AssemblyInfoInputs.cache
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\obj\Debug\net11.0\MotorMetrics.Simulator.AssemblyInfo.cs
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\obj\Debug\net11.0\MotorMetrics.Simulator.csproj.CoreCompileInputs.cache
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\obj\Debug\net11.0\MotorMetrics.Simulator.sourcelink.json
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\obj\Debug\net11.0\MotorMetrics.Simulator.dll
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\obj\Debug\net11.0\refint\MotorMetrics.Simulator.dll
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\obj\Debug\net11.0\MotorMetrics.Simulator.pdb
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\obj\Debug\net11.0\MotorMetrics.Simulator.genruntimeconfig.cache
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\obj\Debug\net11.0\ref\MotorMetrics.Simulator.dll
+C:\Workspace\MotorMetrics\src\MotorMetrics.Simulator\obj\Debug\net11.0\MotorMet.26E682AB.Up2Date

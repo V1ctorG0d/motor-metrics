@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MotorMetrics.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f83cf353c3265d4553f3c1da01a9784a5e8742de")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+125639dd6799c6e6e6cb2609adec4e7688e464c4")]
 [assembly: System.Reflection.AssemblyProductAttribute("MotorMetrics.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MotorMetrics.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

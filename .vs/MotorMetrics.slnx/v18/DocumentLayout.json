@@ -3,16 +3,40 @@
   "WorkspaceRootPath": "C:\\Workspace\\MotorMetrics\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|c:\\workspace\\motormetrics\\src\\motormetrics.api\\hubs\\telemetryhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|solutionrelative:src\\motormetrics.api\\hubs\\telemetryhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|c:\\workspace\\motormetrics\\src\\motormetrics.api\\services\\telemetryprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|solutionrelative:src\\motormetrics.api\\services\\telemetryprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|c:\\workspace\\motormetrics\\src\\motormetrics.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|solutionrelative:src\\motormetrics.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|c:\\workspace\\motormetrics\\src\\motormetrics.api\\endpoints\\telemetryendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|solutionrelative:src\\motormetrics.api\\endpoints\\telemetryendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|c:\\workspace\\motormetrics\\src\\motormetrics.api\\endpoints\\diagnosticsendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|solutionrelative:src\\motormetrics.api\\endpoints\\diagnosticsendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|c:\\workspace\\motormetrics\\src\\motormetrics.api\\endpoints\\vehicleendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|solutionrelative:src\\motormetrics.api\\endpoints\\vehicleendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|c:\\workspace\\motormetrics\\src\\motormetrics.api\\contracts\\telemetrycontracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|solutionrelative:src\\motormetrics.api\\contracts\\telemetrycontracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72EC6A90-5F31-9644-309B-B0D20176EB5C}|src\\MotorMetrics.Simulator\\MotorMetrics.Simulator.csproj|c:\\workspace\\motormetrics\\src\\motormetrics.simulator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72EC6A90-5F31-9644-309B-B0D20176EB5C}|src\\MotorMetrics.Simulator\\MotorMetrics.Simulator.csproj|solutionrelative:src\\motormetrics.simulator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{72EC6A90-5F31-9644-309B-B0D20176EB5C}|src\\MotorMetrics.Simulator\\MotorMetrics.Simulator.csproj|c:\\workspace\\motormetrics\\src\\motormetrics.simulator\\contracts\\telemetrycontracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{72EC6A90-5F31-9644-309B-B0D20176EB5C}|src\\MotorMetrics.Simulator\\MotorMetrics.Simulator.csproj|solutionrelative:src\\motormetrics.simulator\\contracts\\telemetrycontracts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|c:\\workspace\\motormetrics\\src\\motormetrics.api\\hubs\\telemetryhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|solutionrelative:src\\motormetrics.api\\hubs\\telemetryhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B3AF1440-3D43-8D79-2585-00270833FE0F}|src\\MotorMetrics.Api\\MotorMetrics.Api.csproj|c:\\workspace\\motormetrics\\src\\motormetrics.api\\motormetrics.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
@@ -31,15 +55,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "TelemetryContracts.cs",
-              "DocumentMoniker": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Contracts\\TelemetryContracts.cs",
-              "RelativeDocumentMoniker": "src\\MotorMetrics.Api\\Contracts\\TelemetryContracts.cs",
-              "ToolTip": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Contracts\\TelemetryContracts.cs",
-              "RelativeToolTip": "src\\MotorMetrics.Api\\Contracts\\TelemetryContracts.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Title": "TelemetryEndpoints.cs",
+              "DocumentMoniker": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Endpoints\\TelemetryEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\MotorMetrics.Api\\Endpoints\\TelemetryEndpoints.cs",
+              "ToolTip": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Endpoints\\TelemetryEndpoints.cs",
+              "RelativeToolTip": "src\\MotorMetrics.Api\\Endpoints\\TelemetryEndpoints.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwCIAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-17T01:04:05.902Z",
-              "EditorCaption": "",
+              "WhenOpened": "2026-12-18T20:28:59.749Z",
               "OwnerCaption": "%2"
             },
             {
@@ -50,15 +73,93 @@
               "RelativeDocumentMoniker": "src\\MotorMetrics.Api\\Program.cs",
               "ToolTip": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Program.cs",
               "RelativeToolTip": "src\\MotorMetrics.Api\\Program.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwAoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T02:38:01.958Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "TelemetryProcessor.cs",
+              "DocumentMoniker": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Services\\TelemetryProcessor.cs",
+              "RelativeDocumentMoniker": "src\\MotorMetrics.Api\\Services\\TelemetryProcessor.cs",
+              "ToolTip": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Services\\TelemetryProcessor.cs",
+              "RelativeToolTip": "src\\MotorMetrics.Api\\Services\\TelemetryProcessor.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAiwE4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T17:06:34.543Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DiagnosticsEndpoints.cs",
+              "DocumentMoniker": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Endpoints\\DiagnosticsEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\MotorMetrics.Api\\Endpoints\\DiagnosticsEndpoints.cs",
+              "ToolTip": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Endpoints\\DiagnosticsEndpoints.cs",
+              "RelativeToolTip": "src\\MotorMetrics.Api\\Endpoints\\DiagnosticsEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T20:29:43.16Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VehicleEndpoints.cs",
+              "DocumentMoniker": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Endpoints\\VehicleEndpoints.cs",
+              "RelativeDocumentMoniker": "src\\MotorMetrics.Api\\Endpoints\\VehicleEndpoints.cs",
+              "ToolTip": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Endpoints\\VehicleEndpoints.cs",
+              "RelativeToolTip": "src\\MotorMetrics.Api\\Endpoints\\VehicleEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T20:29:30.399Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TelemetryContracts.cs",
+              "DocumentMoniker": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Contracts\\TelemetryContracts.cs",
+              "RelativeDocumentMoniker": "src\\MotorMetrics.Api\\Contracts\\TelemetryContracts.cs",
+              "ToolTip": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Contracts\\TelemetryContracts.cs",
+              "RelativeToolTip": "src\\MotorMetrics.Api\\Contracts\\TelemetryContracts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T01:04:05.902Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Simulator\\Program.cs",
+              "RelativeDocumentMoniker": "src\\MotorMetrics.Simulator\\Program.cs",
+              "ToolTip": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Simulator\\Program.cs",
+              "RelativeToolTip": "src\\MotorMetrics.Simulator\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T20:16:34.167Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TelemetryContracts.cs",
+              "DocumentMoniker": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Simulator\\Contracts\\TelemetryContracts.cs",
+              "RelativeDocumentMoniker": "src\\MotorMetrics.Simulator\\Contracts\\TelemetryContracts.cs",
+              "ToolTip": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Simulator\\Contracts\\TelemetryContracts.cs",
+              "RelativeToolTip": "src\\MotorMetrics.Simulator\\Contracts\\TelemetryContracts.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T20:16:04.361Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "TelemetryHub.cs",
               "DocumentMoniker": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\Hubs\\TelemetryHub.cs",
               "RelativeDocumentMoniker": "src\\MotorMetrics.Api\\Hubs\\TelemetryHub.cs",
@@ -67,12 +168,11 @@
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-17T01:55:05.986Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 9,
               "Title": "MotorMetrics.Api",
               "DocumentMoniker": "C:\\Workspace\\MotorMetrics\\src\\MotorMetrics.Api\\MotorMetrics.Api.csproj",
               "RelativeDocumentMoniker": "src\\MotorMetrics.Api\\MotorMetrics.Api.csproj",
@@ -80,7 +180,6 @@
               "RelativeToolTip": "src\\MotorMetrics.Api\\MotorMetrics.Api.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-17T01:03:42.201Z",
-              "EditorCaption": "",
               "OwnerCaption": "MotorMetrics.Api"
             }
           ]
